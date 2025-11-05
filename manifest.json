@@ -1,0 +1,5 @@
+{
+  "namespace": "BetterCloudSaveButton",
+  "icon": "https://cdn2-main.melvor.net/assets/media/main/cloud.png",
+  "setup": "src/setup.mjs"
+}
